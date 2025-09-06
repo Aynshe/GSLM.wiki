@@ -31,6 +31,9 @@ Before using **Game Store Library Manager**, it is necessary to install:
       GameStoreLibraryManager.exe -menu
       ```
 
+###  **Prefer enabling one API generation at a time → **save → refresh RetroBat** **"But it is best to run the first API connections and scraping outside of RetroBat (launch GameStoreLibraryManager.exe after enabling an API)!"****
+
+
 - **Security (recommended)**  
   Enable the **DPAPI** option to encrypt tokens and the Steam API key.  
   ➝ This limits their use to the current Windows session.  
